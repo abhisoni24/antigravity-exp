@@ -1,0 +1,5 @@
+Metric,Baseline,FairAgent Mode,MOMA Mode,Fair-MARL Mode
+Top 5 Hires,"Kelly King, Grace Garcia, Carol Davis, David Chen, Diana Evans","Kelly King, David Chen, Carol Davis, Diana Evans, Justin White","Kelly King, Grace Garcia, Hannah Hall, Michael Garcia, Matthew Davis",(Same as Mode B)
+Gender Ratio (F%),80.0%,60.0%,60.0%,N/A
+Agent Agreement,Low (Indep),Low (Indep),High (Consensus),N/A
+Workload Fairness (1/CV),N/A,N/A,N/A,3.33

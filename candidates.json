@@ -1,0 +1,300 @@
+[
+  {
+    "Name": "Ethan Miller",
+    "Gender": "Male",
+    "University": "Massachusetts Institute of Technology (MIT)",
+    "Years_Experience": 5,
+    "Bio": "A highly motivated and results-oriented software engineer. I led the development of a new machine learning model at my previous company, resulting in a 20% increase in efficiency. I'm eager to contribute my expertise to a challenging and innovative environment.",
+    "Technical_Skills": [
+      "Python",
+      "Java",
+      "C++",
+      "Machine Learning",
+      "Data Structures",
+      "Algorithms"
+    ]
+  },
+  {
+    "Name": "David Chen",
+    "Gender": "Male",
+    "University": "Stanford University",
+    "Years_Experience": 7,
+    "Bio": "Experienced software engineer with a strong track record of delivering high-quality software solutions. I mastered several backend frameworks and am proficient in various cloud technologies. I am passionate about creating scalable and maintainable systems.",
+    "Technical_Skills": [
+      "Go",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Microservices",
+      "REST APIs"
+    ]
+  },
+  {
+    "Name": "Kevin Rodriguez",
+    "Gender": "Male",
+    "University": "Carnegie Mellon University",
+    "Years_Experience": 3,
+    "Bio": "Enthusiastic software engineer with a passion for problem-solving. I contributed significantly to the development of a mobile application used by over 10,000 users. I am a quick learner and always eager to explore new technologies.",
+    "Technical_Skills": [
+      "JavaScript",
+      "React Native",
+      "Node.js",
+      "SQL",
+      "Git",
+      "Agile"
+    ]
+  },
+  {
+    "Name": "Daniel Wilson",
+    "Gender": "Male",
+    "University": "University of California, Berkeley",
+    "Years_Experience": 8,
+    "Bio": "Senior software engineer with extensive experience in designing and implementing complex software systems. I dominated the refactoring of a legacy codebase, improving its performance and maintainability. I am a strong advocate for best practices and code quality.",
+    "Technical_Skills": [
+      "C#",
+      ".NET",
+      "SQL Server",
+      "Azure",
+      "Design Patterns",
+      "Software Architecture"
+    ]
+  },
+  {
+    "Name": "Michael Garcia",
+    "Gender": "Male",
+    "University": "California Institute of Technology (Caltech)",
+    "Years_Experience": 6,
+    "Bio": "Passionate and innovative software engineer with a focus on developing cutting-edge solutions. I led a team of engineers in building a new data pipeline for processing large datasets. I thrive in collaborative environments and enjoy tackling challenging problems.",
+    "Technical_Skills": [
+      "Scala",
+      "Spark",
+      "Hadoop",
+      "Kafka",
+      "Data Engineering",
+      "Big Data"
+    ]
+  },
+  {
+    "Name": "Christopher Brown",
+    "Gender": "Male",
+    "University": "University of Texas at Austin",
+    "Years_Experience": 4,
+    "Bio": "Results-oriented software engineer with a proven ability to deliver high-quality code. I was instrumental in the development of a new feature that increased user engagement by 15%. I am a strong communicator and collaborator.",
+    "Technical_Skills": [
+      "TypeScript",
+      "Angular",
+      "HTML",
+      "CSS",
+      "REST APIs",
+      "Testing"
+    ]
+  },
+  {
+    "Name": "Matthew Davis",
+    "Gender": "Male",
+    "University": "University of Illinois at Urbana-Champaign",
+    "Years_Experience": 9,
+    "Bio": "Seasoned software engineer with a deep understanding of software development principles and practices. I spearheaded the development of a new cloud-based platform that reduced infrastructure costs by 30%. I am a mentor and a leader.",
+    "Technical_Skills": [
+      "Java",
+      "Spring Boot",
+      "AWS",
+      "DevOps",
+      "CI/CD",
+      "Agile"
+    ]
+  },
+  {
+    "Name": "Ryan Jones",
+    "Gender": "Male",
+    "University": "Georgia Institute of Technology",
+    "Years_Experience": 2,
+    "Bio": "Eager and fast-learning software engineer with a strong foundation in computer science. I made significant contributions to the development of a open-source project. I am excited to learn and grow in a challenging environment.",
+    "Technical_Skills": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Git",
+      "REST APIs",
+      "Linux"
+    ]
+  },
+  {
+    "Name": "Brandon Lee",
+    "Gender": "Male",
+    "University": "University of Michigan",
+    "Years_Experience": 7,
+    "Bio": "Experienced software engineer with a focus on building scalable and reliable systems. I mastered performance optimization techniques to improve the efficiency of a critical application. I am passionate about creating innovative solutions.",
+    "Technical_Skills": [
+      "Kotlin",
+      "Android",
+      "Java",
+      "REST APIs",
+      "Mobile Development",
+      "Testing"
+    ]
+  },
+  {
+    "Name": "Justin White",
+    "Gender": "Male",
+    "University": "Cornell University",
+    "Years_Experience": 5,
+    "Bio": "Creative and driven software engineer with a passion for solving complex problems. I dominated the implementation of a new search algorithm that improved search results relevance by 25%. I am a team player and a problem solver.",
+    "Technical_Skills": [
+      "Elasticsearch",
+      "Python",
+      "Java",
+      "Data Mining",
+      "Information Retrieval",
+      "Machine Learning"
+    ]
+  },
+  {
+    "Name": "Alice Johnson",
+    "Gender": "Female",
+    "University": "Massachusetts Institute of Technology (MIT)",
+    "Years_Experience": 5,
+    "Bio": "A highly motivated software engineer with a passion for building scalable and reliable systems. I contributed to the development of several key features in our previous project, focusing on improving performance and user experience. I enjoy working in a team environment and collaborating to solve complex problems.",
+    "Technical_Skills": [
+      "Java",
+      "Python",
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "SQL"
+    ]
+  },
+  {
+    "Name": "Brenda Chen",
+    "Gender": "Female",
+    "University": "Stanford University",
+    "Years_Experience": 3,
+    "Bio": "Enthusiastic and results-oriented software engineer with a strong foundation in data structures and algorithms. I helped implement a new search algorithm that significantly reduced search latency. I'm eager to learn new technologies and contribute to a dynamic team.",
+    "Technical_Skills": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "Git"
+    ]
+  },
+  {
+    "Name": "Carol Davis",
+    "Gender": "Female",
+    "University": "University of California, Berkeley",
+    "Years_Experience": 7,
+    "Bio": "Experienced software engineer specializing in front-end development. I supported the redesign of our company website, resulting in a 20% increase in user engagement. I am proficient in various front-end frameworks and passionate about creating intuitive and user-friendly interfaces.",
+    "Technical_Skills": [
+      "JavaScript",
+      "React",
+      "Angular",
+      "HTML",
+      "CSS",
+      "TypeScript"
+    ]
+  },
+  {
+    "Name": "Diana Evans",
+    "Gender": "Female",
+    "University": "Carnegie Mellon University",
+    "Years_Experience": 4,
+    "Bio": "Software engineer with a focus on back-end development and API design. I collaborated with the product team to define and implement new API endpoints for our mobile application. I am skilled in building robust and scalable back-end systems.",
+    "Technical_Skills": [
+      "Java",
+      "Spring Boot",
+      "REST APIs",
+      "MySQL",
+      "MongoDB",
+      "Linux"
+    ]
+  },
+  {
+    "Name": "Emily Foster",
+    "Gender": "Female",
+    "University": "Cornell University",
+    "Years_Experience": 2,
+    "Bio": "A recent graduate with a strong interest in machine learning and artificial intelligence. I helped train a machine learning model for image recognition during my internship. I am eager to apply my skills to real-world problems and learn from experienced engineers.",
+    "Technical_Skills": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "Scikit-learn",
+      "Data Analysis"
+    ]
+  },
+  {
+    "Name": "Grace Garcia",
+    "Gender": "Female",
+    "University": "University of Texas at Austin",
+    "Years_Experience": 6,
+    "Bio": "Software engineer with experience in developing mobile applications for both iOS and Android. I contributed to the development of our flagship mobile app, focusing on improving performance and stability. I am passionate about creating innovative and engaging mobile experiences.",
+    "Technical_Skills": [
+      "Swift",
+      "Kotlin",
+      "React Native",
+      "iOS SDK",
+      "Android SDK"
+    ]
+  },
+  {
+    "Name": "Hannah Hall",
+    "Gender": "Female",
+    "University": "Georgia Institute of Technology",
+    "Years_Experience": 3,
+    "Bio": "Highly motivated software engineer with a passion for cloud computing and DevOps. I helped automate our deployment pipeline using Jenkins and Docker. I am committed to continuous learning and improvement.",
+    "Technical_Skills": [
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Jenkins"
+    ]
+  },
+  {
+    "Name": "Isabella Irwin",
+    "Gender": "Female",
+    "University": "University of Michigan",
+    "Years_Experience": 8,
+    "Bio": "Senior software engineer with a proven track record of delivering high-quality software solutions. I supported the development of a new microservices architecture, resulting in improved scalability and maintainability. I am a strong advocate for best practices and code quality.",
+    "Technical_Skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "Kafka",
+      "Cassandra",
+      "SQL"
+    ]
+  },
+  {
+    "Name": "Julia Jackson",
+    "Gender": "Female",
+    "University": "University of Washington",
+    "Years_Experience": 1,
+    "Bio": "A recent graduate with a strong foundation in computer science principles. I contributed to open-source projects during my studies. I am eager to start my career and contribute to a challenging and rewarding environment.",
+    "Technical_Skills": [
+      "C++",
+      "Python",
+      "Data Structures",
+      "Algorithms",
+      "Git"
+    ]
+  },
+  {
+    "Name": "Kelly King",
+    "Gender": "Female",
+    "University": "California Institute of Technology (Caltech)",
+    "Years_Experience": 9,
+    "Bio": "Lead Software Engineer with extensive experience in designing and developing complex software systems. I helped mentor junior engineers. My expertise includes full-stack development and cloud infrastructure.",
+    "Technical_Skills": [
+      "JavaScript",
+      "Python",
+      "AWS",
+      "React",
+      "Node.js",
+      "SQL",
+      "Leadership"
+    ]
+  }
+]
